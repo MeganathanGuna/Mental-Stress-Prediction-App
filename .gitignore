@@ -1,0 +1,19 @@
+# Model files
+*.pkl
+
+# Data files
+data/
+
+# Images
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.env
+
+# VS Code
+.vscode/
